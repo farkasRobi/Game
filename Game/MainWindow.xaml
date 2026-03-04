@@ -8,7 +8,7 @@
         <Viewbox Stretch="Fill">
             <Canvas Width="800" Height="450">
                 <Image Source="/Resources/dino.png" Canvas.Left="-20" Canvas.Top="0" Width="836" Height="450" Stretch="Fill" HorizontalAlignment="Left" VerticalAlignment="Center"/>
-                <TextBlock Canvas.Left="10" Canvas.Top="40" FontSize="50" FontWeight="ExtraBold" FontFamily="MV Boli">Untitled Mario Game</TextBlock>
+                    <TextBlock Canvas.Left="10" Canvas.Top="40" FontSize="50" FontWeight="ExtraBold" FontFamily="a">Parking simulator</TextBlock>
                 <Button Canvas.Left="620" Canvas.Top="170" Width="150" Height="30" Content="Play"
                     FontSize="20" Background="Green" FontWeight="Bold"/>
                 <Button Canvas.Left="620" Canvas.Top="210" Width="150" Height="30" Content="Credits"
@@ -18,8 +18,8 @@
             </Canvas>
         </Viewbox>
     </Grid>
-        <Grid x:Name="DeathScreen" Visibility="Hidden" Background="Black">
-            <TextBlock Text="You Died" FontSize="50" FontWeight="Bold" FontFamily="MV Boli" Foreground="Red" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <Grid x:Name="Credits" Visibility="Collapsed">
+            
         </Grid>
     </Grid>
 </Window>
